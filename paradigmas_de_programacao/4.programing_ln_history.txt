@@ -1,0 +1,22 @@
+Antes de continuarmos, vamos voltar um pouco no tempo e entender como a programação surgiu e como ela evoluiu ao longo dos anos.
+Para começarmos:
+Alguém sabe me dizer qual foi a primeira forma de programação?
+
+A primeira forma de programação foi a linguagem de máquina, escrita diretamente em binário, ou seja, 0s e 1s.
+Cada instrução era representada por uma sequência específica de bits, que precisava ser escrita com extrema precisão para uma máquina específica.
+
+Na época, usavam-se os famosos cartões perfurados, que armazenavam fisicamente as instruções e eram lidos pelas máquinas. Os furos nos cartões representavam os bits (0s e 1s), e os programadores precisavam perfurar manualmente cada um — um processo extremamente trabalhoso, propenso a erros e bastante limitado. Além disso, o hardware era caro, pouco acessível e longe de ser performático como os que temos hoje.
+
+Com o avanço do poder computacional e o surgimento de novos periféricos, os cartões foram substituídos por dispositivos de entrada mais práticos, como o teclado e, mais tarde, o mouse — o que tornou a interação com os computadores mais intuitiva.
+
+Nesse contexto surgiu a chamada linguagem de montagem (Assembly), uma forma um pouco mais amigável de programar. Em vez de escrever diretamente em binário, os programadores passaram a utilizar símbolos e abreviações para representar instruções. Ainda assim, era uma linguagem de baixo nível, fortemente atrelada à arquitetura da máquina.
+
+Já na década de 1950, surgiram as primeiras linguagens de programação de alto nível, como Fortran e Cobol, que permitiram aos programadores escreverem códigos mais complexos sem se preocupar tanto com os detalhes do hardware. Isso só foi possível com o surgimento dos compiladores, que traduziam o código de alto nível para linguagem de máquina. No entanto, era necessário que cada compilador fosse adaptado para o sistema operacional e hardware específicos, o que ainda impunha certas limitações.
+
+Com o avanço tecnológico nas décadas seguintes, surgiram linguagens como C, Pascal, BASIC, Algol e Lisp, que tornaram a programação mais acessível, próxima da linguagem humana e muito mais prática.
+Essas linguagens permitiam aos programadores focar mais na lógica dos programas do que nos detalhes técnicos da máquina.
+
+A partir da década de 1970 e 1980, novas linguagens como C++, Java, Python e Ruby passaram a implementar e consolidar paradigmas de programação (como o orientado a objetos, funcional, procedural, entre outros).
+Sem dúvida, esse foi um período marcante para a consolidação da programação como conhecemos hoje.
+
+Abaixo está uma imagem que mostra a evolução das linguagens de programação ao longo dos anos e como elas se influenciam entre si.

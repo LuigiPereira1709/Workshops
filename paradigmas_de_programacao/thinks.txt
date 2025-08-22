@@ -1,0 +1,28 @@
+- Utilizar a fala de pericles sobre conhecimento
+- Utilizar os cartoes perfurados pelas maquinas da ibm, traduzir as intrucoes e dizer o que determinado cartao realizava
+- Encontrar outra analogia para poliglota iletrado x mestre linguistico sem dominio fluente da linguistica
+- Surgimento dos HOLS, apontar semelhanca entre as formulas nos cartoes perfurados com o intuito de fortran(Formula Translator)
+- Utilizar a imagem da historia de vida e surgimento das linguagens de programacao
+- Citar cada comunidades: ciencia e engenharia, inteligencia artificial, aplicacoes empresariais, sistemas e redes, educacao e world wide web.
+  Dizer quais sao os paradigmas predominantes nessas comunidades e citar exemplos de projetos e linguagens de codigo aberto
+- Abstracao, explicar o que em termos gerais, nos termos de programacao  e em termos de resolucao de problemas
+- Maquina de von neuman ira puxar fazer referencia ao paradigma imperativo
+
+
+Flux
+1. Apresentar o assunto
+2. Apresentar o apresentador
+3. Interagir com o publico para verificar quem conhece alguma linguagem e quais paradigmas conhecem
+4. Iniciar uma leve introducao a historia da programacao e como ela evoluiu, desde cartoes perfurados ate linguagens high level
+*5. Explicar o conceito da palavra paradigma em termos gerais e explicar o que signfica no campo da programacao
+6. Abordar como os paradigmas imperativo e declarativo buscam abstrair a complexidade
+7. Explicar o que e e qual a importancia de sabermos abstrair problemas reais e complexos do mundo real
+8. Iniciar a explicacao sobre o paradigma imperativo, utilizar o conceito de von neumann para tracar uma origem para a ideia
+9. Abordar cada subparadigma do imperativo: Procedural, poo, estruturado
+10. Iniciar a explicacao sobre o paradigma declarativo, explicar como ela funciona e o que busca abstrair
+11. Abordar cada subparadigma do declarativo: funcional e logico
+12. Apontar as diferencas entre imperativo e declarativo
+13. Citar as comunidades e quais paradigmas costumam ser predominantes dentro delas
+14. Listar as linguagens multiparadigmas
+15. Bonus (caso de tempo): falar um pouco sobre paradigma orientado a eventos e paradigma de threading
+16. Concluir a apresentacao

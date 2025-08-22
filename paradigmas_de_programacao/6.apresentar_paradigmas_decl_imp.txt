@@ -1,0 +1,6 @@
+Afinal, quais são os paradigmas de programação?
+Atualmente, podemos dividir os paradigmas de programação em dois grandes grupos: paradigma imperativo e paradigma declarativo.
+
+O paradigma imperativo é historicamente o mais utilizado e ensinado, com foco em como as coisas devem ser feitas. Já o paradigma declarativo tem ganhado cada vez mais espaço, com foco em o que deve ser feito, deixando que a implementação dos passos fique a cargo do interpretador ou compilador.
+
+Cada um desses grandes paradigmas dá origem a subparadigmas, que são estilos ou abordagens diferentes de programação dentro da mesma filosofia. Mesmo pertencendo ao mesmo grupo, cada subparadigma possui suas próprias características, vantagens e aplicações específicas, e pode ser mais adequado para determinados tipos de problemas.

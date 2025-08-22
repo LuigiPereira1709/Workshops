@@ -1,0 +1,37 @@
+Paradigma Lógico
+O paradigma lógico é um estilo de programação baseado em lógica formal, mais especificamente na lógica de predicados de primeira ordem. Nesse paradigma, o foco não está em como o programa deve ser executado (como no paradigma imperativo), mas sim no que deve ser verdade para que um problema seja resolvido.
+
+Características principais:
+Os programas são compostos por fatos e regras, e a computação consiste em fazer perguntas (consultas) com base nesses fatos e regras.
+
+A linguagem mais conhecida desse paradigma é o Prolog.
+
+Em vez de comandos ou instruções sequenciais, você declara relações e deixa que o motor lógico (o interpretador ou o resolvedor) descubra como atingir o resultado.
+
+Exemplo (forma conceitual):
+prolog
+fato:    pai(joao, maria).
+regra:   avo(X, Y) :- pai(X, Z), pai(Z, Y).
+A ideia é: se João é pai de Maria, e Maria é pai/mãe de alguém, então João é avô desse alguém.
+
+Você não está dizendo como o programa deve buscar essa informação, apenas o que é verdade sobre os relacionamentos. Quando você faz uma consulta, como:
+
+prolog
+?- avo(joao, Y).
+O sistema irá procurar uma resposta com base nos fatos e regras declaradas.
+
+Vantagens do paradigma lógico:
+Permite expressar problemas complexos com poucas linhas, usando raciocínio lógico.
+
+Ideal para aplicações como sistemas especialistas, resolução de problemas com regras, inteligência artificial, consultas em bancos de dados relacionais, etc.
+
+Promove uma clara separação entre o que é um problema e como resolvê-lo, tornando os programas mais declarativos e de alto nível.
+
+Desafios e limitações:
+Pode ter desempenho inferior em algumas aplicações, comparado a paradigmas imperativos.
+
+A curva de aprendizado pode ser mais acentuada, pois o raciocínio lógico nem sempre é intuitivo para iniciantes.
+
+Nem todos os tipos de problema se encaixam bem nesse modelo.
+
+

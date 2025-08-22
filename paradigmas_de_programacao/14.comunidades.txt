@@ -1,0 +1,44 @@
+Paradigmas e suas comunidades
+Cada paradigma tem mais aderência em certos contextos e áreas, conforme suas características. Veja onde cada um costuma ser mais aplicado:
+
+🧠 Ciência & Engenharia
+Funcional e imperativo
+
+Usado em simulações, cálculos matemáticos, estatística e engenharia de software.
+
+Linguagens como Python (imperativo/flexível) e Haskell (funcional) são populares.
+
+🌐 World Wide Web
+Declarativo e orientado a objetos
+
+HTML, CSS e JavaScript (declarativos/OO) dominam o front-end.
+
+Back-ends com OO (Java, Python) e frameworks declarativos (React, Vue).
+
+🌍 Redes & Sistemas
+Procedural e estruturado
+
+Scripts de automação, gerenciamento de servidores e sistemas embarcados.
+
+Shell Script, C, Python e Perl são comuns.
+
+🎓 Educação
+Estruturado, procedural e orientado a objetos
+
+Usado para ensinar lógica, estrutura de dados e organização de código.
+
+Linguagens como Pascal, Python e Java são comuns no ensino.
+
+💼 Aplicações Empresariais
+Orientado a objetos e declarativo
+
+Fortemente usado em sistemas corporativos, ERP, CRM, bancos.
+
+Java, C#, SQL, e frameworks declarativos (como Spring).
+
+🤖 Inteligência Artificial
+Lógico, funcional e declarativo
+
+Prolog (lógico), Lisp (funcional) e Python (versátil) são tradicionais.
+
+Aplicado em inferência lógica, aprendizado de máquina e PLN.

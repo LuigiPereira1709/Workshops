@@ -1,0 +1,33 @@
+Paradigmas de Programação —  Afinal, o que são?
+Antes disso... o que é um paradigma?
+
+Paradigma é um modelo, uma forma de pensar, de resolver problemas.
+Um mesmo problema pode ter várias soluções possíveis —  e cada forma lógica, racional e metódica de resolvê-lo representa um paradigma.
+
+Exemplo do dia a dia: fazer um cafezinho ☕
+O que é um cafezinho?
+É uma bebida quente feita a partir de grãos de café torrados e moídos, misturados com água quente.
+
+Como fazer um cafezinho?
+Existem várias formas:
+
+1. Coado no filtro de papel
+
+2. Na cafeteira elétrica
+
+3. Na prensa francesa
+
+4. No fogão, com uma panela
+
+5. No espresso
+
+6. Em uma chaleira, direto na xícara...
+
+Cada um desses métodos é um “paradigma” de se fazer café.
+Cada um com seus prós e contras: sabor, praticidade, tempo, custo, equipamento disponível...
+
+E na programação?
+A lógica é a mesma! No mundo do código, paradigmas de programação são diferentes formas de pensar e estruturar soluções para problemas.
+Só que aqui, os "métodos" já são mais bem definidos —  como Programação Orientada a Objetos, Funcional, Estruturada, Lógica, entre outros.
+
+Cada um tem suas vantagens e usos ideais, dependendo da situação, do tipo de sistema e até das preferências da equipe.

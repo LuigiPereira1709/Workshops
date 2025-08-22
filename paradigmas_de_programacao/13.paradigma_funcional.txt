@@ -1,0 +1,19 @@
+Paradigma Funcional
+O paradigma funcional é um estilo de programação baseado em funções matemáticas puras, onde o foco está em o que fazer, e não como fazer — seguindo a ideia declarativa.
+
+Características principais:
+Imutabilidade: dados não são alterados, e sim transformados em novos dados.
+
+Funções puras: sempre produzem o mesmo resultado para os mesmos argumentos e não causam efeitos colaterais.
+
+Alta ordem: funções podem ser passadas como parâmetros e retornadas por outras funções.
+
+Vantagens:
+Código mais conciso, modular e previsível.
+
+Facilita concorrência e paralelismo, já que não há alterações de estado.
+
+Aplicações comuns:
+Manipulação de listas, dados e transformações com map, filter, reduce.
+
+Muito usado em áreas como ciência de dados, programação reativa e processamento paralelo.

@@ -1,0 +1,17 @@
+Programação Orientada a Objetos (POO)
+A Programação Orientada a Objetos, ou POO, surgiu como uma evolução do paradigma imperativo estruturado, com o objetivo de facilitar a modelagem de sistemas mais complexos, aproximando o código da forma como representamos o mundo real.
+
+Nesse paradigma, o foco deixa de ser apenas os procedimentos e funções, e passa a ser os objetos: entidades que combinam dados (atributos) e comportamentos (métodos).
+
+A ideia central da POO é agrupar dados e as operações que podem ser feitas sobre eles dentro de unidades chamadas de objetos, baseados em classes — que funcionam como moldes ou modelos para criar os objetos.
+
+Por que a POO se tornou tão popular?
+Organização: facilita a estruturação de projetos grandes e complexos.
+
+Reutilização: classes e objetos podem ser reutilizados em diferentes partes do sistema ou em outros projetos.
+
+Facilidade de manutenção: alterações em um objeto não afetam outras partes do sistema (desde que bem encapsulado).
+
+Modelagem mais natural: permite modelar problemas de forma mais próxima da realidade, usando entidades como "Pessoa", "Carro", "Produto", etc.
+
+A POO é amplamente utilizada em desenvolvimento de software moderno, especialmente em sistemas empresariais, aplicações web, jogos, frameworks e APIs.

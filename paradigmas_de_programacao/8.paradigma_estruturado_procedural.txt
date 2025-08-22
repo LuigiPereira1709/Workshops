@@ -1,0 +1,19 @@
+Paradigmas Procedural e Estruturado
+
+O paradigma procedural é um dos modelos de programação mais antigos e forma a base do paradigma imperativo. Nele, a lógica do programa é dividida em procedimentos (também chamados de funções ou sub-rotinas), que organizam o código em blocos reutilizáveis. É muito comum que programadores iniciantes tenham seu primeiro contato com esse paradigma ao aprender lógica de programação ou algoritmos.
+
+Dentro do paradigma procedural, surgiu uma abordagem mais disciplinada: o paradigma estruturado. Ele propõe a utilização de três estruturas fundamentais para o controle de fluxo: sequência, seleção (condicionais) e repetição (laços). Essa abordagem evita o uso de comandos como goto, promovendo modularidade, clareza e manutenibilidade.
+
+Embora muitas vezes os termos "procedural" e "estruturado" sejam usados como sinônimos, o paradigma estruturado pode ser visto como uma evolução ou refinamento do procedural, com foco maior na organização lógica e previsibilidade do código.
+
+Essas abordagens são bastante utilizadas em scripts de automação, geração de relatórios, manipulação de dados e em sistemas mais simples, onde a programação orientada a objetos pode ser um exagero.
+
+Tabela de Comparação Ajustada:
+Característica	Procedural	Estruturado
+Foco principal	Divisão em procedimentos/funções	Organização do fluxo de controle
+Modularidade	Presente, mas depende do programador	Altamente incentivada
+Controle de fluxo	Pode usar qualquer comando, incluindo goto	Baseado em sequência, seleção e repetição
+Clareza e manutenção	Pode variar	É prioridade
+Aplicação	Scripts, algoritmos simples	Programas com maior exigência de organização
+
+

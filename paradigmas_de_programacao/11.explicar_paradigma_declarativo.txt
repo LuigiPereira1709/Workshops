@@ -1,0 +1,8 @@
+Paradigma Declarativo
+O paradigma declarativo é um estilo de programação que se concentra em descrever o que deve ser feito, em vez de detalhar como isso deve ser feito. Em vez de listar uma sequência de passos para resolver um problema, o programador define o resultado desejado, e o sistema se encarrega de encontrar a melhor forma de alcançá-lo.
+
+Esse paradigma opera em um nível mais alto de abstração, escondendo os detalhes da implementação. Isso permite que o programador se concentre mais na lógica do problema e menos na mecânica da execução.
+
+Esse estilo de programação costuma ser mais próximo das linguagens naturais, o que pode torná-lo mais legível e, em alguns casos, mais fácil de manter.
+
+Obs: Linguagens baseadas nesse paradigma são frequentemente utilizadas em contextos onde a descrição da lógica ou do resultado é mais importante que o processo em si.

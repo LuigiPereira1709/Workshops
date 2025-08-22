@@ -1,0 +1,18 @@
+Paradigma Imperativo
+O paradigma imperativo é o mais próximo da forma como os computadores funcionam — e também se assemelha bastante à maneira como os humanos costumam pensar ao resolver problemas passo a passo.
+
+Esse estilo de programação se concentra em como o computador deve executar uma tarefa, e não apenas o que deve ser feito. A lógica é construída por meio de comandos sequenciais, que alteram o estado do programa ao longo do tempo.
+
+Em geral, esse paradigma envolve:
+
+Declaração e manipulação de variáveis
+
+Controle de fluxo (condições e decisões)
+
+Repetição (laços e loops)
+
+Alterações explícitas de estado
+
+É bastante semelhante à forma como escrevemos algoritmos em pseudocódigo, com instruções claras e sequenciais.
+
+Obs: Embora muitas linguagens modernas adotem múltiplos paradigmas, várias delas suportam ou foram fortemente influenciadas pelo paradigma imperativo.
